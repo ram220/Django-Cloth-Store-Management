@@ -1,0 +1,42 @@
+{% extends 'client/base.html' %}
+
+
+{% block title %}Contact-Us - My Store{% endblock %}
+
+
+
+{% block content %}
+
+    <h2 class="text-center mt-4">Contact Us</h2>
+    <form method="POST" action="">
+        {% csrf_token %}
+        <div class="border w-25 m-auto mt-3 p-3  mb-5" >
+            <div class="mt-3">
+                <label for="">Name</label>
+                <input class="form-control" type="text" name="name" required>
+            </div>
+            <div class="mt-3">
+                <label for="">Email</label>
+                <input class="form-control" type="text" name="email" required>
+            </div>
+            <div class="mt-3">
+                <h6 class="text-center">How can we help you</h6>
+                <textarea class="form-control" name="message" placeholder="write your feed back" required style="height: 200px;"></textarea>
+            </div>
+            <div class="mt-3">
+                <label for="">Mobile Number</label>
+                <input class="form-control" type="text" name="mobile">
+            </div>
+            <button type="submit" class="btn btn-secondary mt-3 w-100">Send</button>
+        </div>
+    </form>
+
+    {% if alert %}
+<script>
+    alert("{{ alert }}");
+</script>
+{% endif %}
+
+
+{% endblock %}
+

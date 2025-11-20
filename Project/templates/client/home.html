@@ -1,0 +1,180 @@
+{% extends 'client/base.html' %}
+{% load static %}
+
+
+{% block title %}Home - My Store{% endblock %}
+
+{% block content %}
+
+
+    <div class="hero-section">
+        <p class="banner-msg">Discover the latest trends in fashion. Shop quality clothing with ease and comfort.</p>
+    </div>
+    <div class="body mt-5">
+        <div class="heading">
+            <h2>Featured Products</h2>
+        </div>
+        <div class="container mt-3 p-3">
+            <div class="row">
+                <div class="col-md-3 ">
+                    <div class="card card1">
+                        <p  class="category">Women</p>
+                    </div>
+                    <div class="details">
+                        <p class="name">Slip Dress</p>
+                        <p class="price">$ 11</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card card2">
+                        <p class="category">Women</p>
+                    </div>
+                    <div class="details">
+                        <p class="name">Slip Dress</p>
+                        <p class="price">$ 11</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card card3">
+                        <p class="category">Kids</p>
+                    </div>
+                    <div class="details">
+                        <p class="name">Slip Dress</p>
+                        <p class="price">$ 11</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card card4">
+                        <p class="category">Women</p>
+                    </div>
+                    <div class="details">
+                        <p class="name">Slip Dress</p>
+                        <p class="price">$ 11</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-2">
+                <div class="col-md-3">
+                    <div class="card card5">
+                        <p class="category">Women</p>
+                    </div>
+                    <div class="details">
+                        <p class="name">Slip Dress</p>
+                        <p class="price">$ 11</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card card6">
+                        <p class="category">Women</p>
+                    </div>
+                    <div class="details">
+                        <p class="name">Slip Dress</p>
+                        <p class="price">$ 11</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card card7">
+                        <p class="category">Men</p>
+                    </div>
+                    <div class="details">
+                        <p class="name">Slip Dress</p>
+                        <p class="price">$ 11</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card card8">
+                        <p class="category">Kids</p>
+                    </div>
+                    <div class="details">
+                        <p class="name">Slip Dress</p>
+                        <p class="price">$ 11</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-2">
+                <div class="col-md-3">
+                    <div class="card card9">
+                        <p class="category">Kids</p>
+                    </div>
+                    <div class="details">
+                        <p class="name">Slip Dress</p>
+                        <p class="price">$ 11</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card card10">
+                        <p class="category">Women</p>
+                    </div>
+                    <div class="details">
+                        <p class="name">Slip Dress</p>
+                        <p class="price">$ 11</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card card11">
+                        <p class="category">Kids</p>
+                    </div>
+                    <div class="details">
+                        <p class="name">Slip Dress</p>
+                        <p class="price">$ 11</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card card12">
+                        <p class="category">Kids</p>
+                    </div>
+                    <div class="details">
+                        <p class="name">Slip Dress</p>
+                        <p class="price">$ 11</p>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+
+
+    <div class="about-section mt-3 p-3">
+        <div class="row">
+            <div class="col-md-6 content">
+                <h2>About</h2>
+                <p>Welcome to [Your Store Name], your one-stop destination for quality fashion. 
+                    We bring you the latest trends in clothing for men, women, and kids, with a focus on comfort, 
+                    style, and affordability. Shop with confidence and discover collections curated just for you</p>
+                    <button class="see-more">See More</button>
+
+            </div>
+            <div class="col-md-6 cover-photo">
+                <img src="{% static 'images/coverpic.png'%}" alt="coverpic">
+            </div>
+            
+        </div>
+    </div>
+
+    <div class="benefits mt-5 d-flex justify-content-center align-items-center gap-5">
+        <div class="free-delivery">
+            <i class="fa-solid fa-truck-fast" style="color: #6c757d;"></i>
+            <p>No need to spend extra on shipping. 
+                Enjoy stylish clothing at affordable prices with fast, 
+                free, and reliable doorstep delivery.
+            </p>
+        </div>
+        <div class="save-money">
+            <i class="fa-solid fa-hand-holding-dollar" style="color: #6c757d;"></i>
+            <p>Your money is always safe with us. We guarantee 100%
+                 secure transactions through trusted payment 
+                 gateways and encrypted systems.
+            </p>
+        </div> 
+         <div class="service">
+            <i class="fa-solid fa-headset" style="color: #6c757d;"></i>
+            <p>Get help anytime, anywhere. Our friendly support 
+                team is available 24/7 to solve your queries quickly 
+                and provide smooth shopping.</p>
+        </div>
+        
+
+    </div>
+
+
+{% endblock %}

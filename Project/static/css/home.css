@@ -1,0 +1,294 @@
+.navbar{
+    background-color:white;
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.logo{
+    display: flex;
+    align-items: center;
+}
+.logo img{
+    width: 60px;
+    height: 70px;
+    margin-left: 50px;
+}
+
+.nav-links{
+    display: flex;
+    gap: 25px;
+    margin-right: 50px;
+}
+.nav-links a{
+    text-decoration: none;
+    color: black;
+   font-weight: 500;   
+}
+.nav-links a:hover{
+    color: #6c757d;
+}
+.nav-secondpart{
+    display: flex;
+    align-items: center;
+}
+.search-box{
+    position: relative;
+}
+
+.search-box input{
+    padding: 8px 30px 8px 10px;
+    border-radius: 20px;
+    border: 1.5px solid #6c757d;;
+    font-size: 10px;
+    width: 130px;
+    outline: none;
+}
+.search-box i{
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #6c757d;
+}
+.fa-cart-shopping{
+    font-size: 25px;
+    margin-left: 27px;
+    margin-right: 10px;
+}
+
+/* hero-section */
+.hero-section {
+    margin-top: 30px;
+    background-image: url('../images/groupShirts.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 350px;
+    width: 100vw;
+
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+.banner-msg{
+    background-color: white;
+    color: black;
+    height: 35px;
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+
+/* body */
+.heading{
+    margin-top: 15px;
+}
+.heading h2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.categories{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card{
+    margin-top: 10px;
+    height: 220px;
+    width: 250px;
+    position: relative;
+}
+
+.card1{
+    background-image: url('../images/saree1.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.card2{
+    background-image: url('../images/dress5.png');
+       background-size: cover;
+    background-repeat: no-repeat;
+}
+.card3{
+    background-image: url('../images/kids3.png');
+       background-size: cover;
+    background-repeat: no-repeat;
+}
+.card4{
+    background-image: url('../images/dress3.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.card5{
+    background-image: url('../images/dress4.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.card6{
+    background-image: url('../images/shirt1.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.card7{
+    background-image: url('../images/shirt2.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.card8{
+    background-image: url('../images/kids1.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.card9{
+    background-image: url('../images/kids2.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.card10{
+    background-image: url('../images/dress2.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.card11{
+    background-image: url('../images/kids4.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.card12{
+    background-image: url('../images/boy1.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+
+.category{
+    background-color: black;
+    color: white;
+    width: 60px;
+    border: 1px solid black;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    position: absolute;
+    top: 10px;
+    left: 10px; 
+}
+
+.details{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.name{
+    margin: 3px;
+    opacity: 0.8;
+    margin-top: 15px;
+}
+.price{
+    font-size: 1.1rem;
+    
+}
+.cover-photo img{
+    width: 300px;
+    height: 400px;
+}
+.about-section{
+    margin-left: 60px;
+}
+.cover-photo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.see-more{
+    margin-top: 30px;
+    border: 1px solid ;
+    border-radius: 7px;
+    color: black;
+    padding: 3px;
+}
+
+.see-more:hover{
+    background-color: #6c757d;
+    border: 1px solid #6c757d;
+    color: white;
+    cursor: pointer;
+}
+
+.benefits div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    height: 200px;
+    text-align: center;
+}
+.benefits i{
+    font-size: 40px;
+    opacity: 0.8;
+    margin-bottom: 15px;
+}
+
+/* footer */
+
+.logo-col img{
+    width: 140px;
+    height: 120px; 
+}
+.logo-col p{
+    text-align: justify;
+    max-width: 90%;
+}
+
+.quick-links{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.quick-links a{
+    margin-top: 15px;
+    text-decoration: none;
+    color:black;
+    font-weight: 400;
+    
+}
+.quick-links a:hover{
+    color: rgb(253, 107, 3);
+
+}
+
+.find-us{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.find-us a{
+     margin-top: 15px;
+    text-decoration: none;
+    color:black;
+    font-weight: 400;
+}
+.find-us a:hover{
+    color: rgb(249, 106, 4);
+}
+
+
+
+
+
+

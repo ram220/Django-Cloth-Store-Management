@@ -1,0 +1,76 @@
+{% extends 'client/base.html' %}
+
+
+{% block title %}Products - My Store{% endblock %}
+
+{% block content %}
+
+
+   <div class="container mt-3">
+    <h2 class="text-center mb-4">Our Products</h2>
+        
+        <div class="nav-tabs d-flex justify-content-center gap-3 p-3">
+            <button class="cat-option" data-category="All">All</button>
+            <button class="cat-option" data-category="Men">Men</button>
+            <button class="cat-option" data-category="Women">Women</button>
+            <button class="cat-option" data-category="Kids Girls">Kids Girls</button>
+            <button class="cat-option" data-category="Kids Boys">Kids Boys</button>
+        </div>
+
+            <div class="row justify-content-center" id="products-container">
+            {% if no_results %}
+        <div class="col-12 text-center mt-5">
+            <h4 class="text-muted">No items found for “{{ query }}”</h4>
+        </div>
+        {% else %}
+            {% for product in products %}
+            <div class="col-6 col-md-3 mb-4 product-card" data-category="{{ product.category }}">
+                <div class="card h-100 shadow-sm">
+                    <div class="product-img">
+                        <a href="{% url 'add_to_cart' product.id %}">
+                            <i class="fa-solid fa-plus add-icon"></i>
+                        </a>                         
+                        <img class="card-img-top" src="{{ product.image.url }}" alt="{{ product.name }}" style="object-fit: cover; height: 350px; padding: 10px;">
+                    </div>
+                    <div class="card-footer text-center">
+                        <h5 class="card-title mb-1">{{ product.name }}</h5>
+                        <h6 class="text-muted">{{ product.brand }}</h6>
+                        <p class="card-text mb-0">₹{{ product.price }}</p>
+                        
+                        <a href="{% url 'product_review' product.id %}" class="btn btn-decondary">see more</a>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+    {% endif %}
+</div>
+
+</div>
+
+
+
+
+<script>
+const buttons = document.querySelectorAll(".cat-option");
+const products = document.querySelectorAll(".product-card");
+
+buttons.forEach(btn => {
+    btn.addEventListener("click", () => {
+        const category = btn.getAttribute("data-category");
+        
+        products.forEach(prod => {
+            if(category === "All" || prod.getAttribute("data-category") === category) {
+                prod.style.display = "block";
+            } else {
+                prod.style.display = "none";
+            }
+        });
+    });
+});
+</script>
+
+{% endblock %}
+
+{% block footer %}
+{% endblock %}
+
